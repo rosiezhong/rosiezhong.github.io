@@ -17,7 +17,7 @@
 [Instagram](https://www.instagram.com/rosie_zzzhong/) <br>
 <br>
 <br>
-## Personal Hobbies
+## Systems, Essays & Public Thinking
 [Philosophy substack](https://rosiezzztheories.substack.com/) <br>
 [Creative Writing](https://rosiezwritings.wordpress.com/) <br>
 
