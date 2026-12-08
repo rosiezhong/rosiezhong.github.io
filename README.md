@@ -1,7 +1,7 @@
 # Rosie Zhong's homepage
 
 ## Contact information
-[Email](mailto:rosiezhongxf@gmail.com)
+[Email](mailto:rosiezhongxf@gmail.com) <br>
 [LinkedIn](https://www.linkedin.com/in/rosie-zhong-xuefeng/) <br>
 [Instagram](https://www.instagram.com/rosie_zzzhong/) <br>
 <br>
